@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coastal Calm Collective - Minimalist Design</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind for custom colors and fonts -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'coastal-cream': '#F8F4E3',
+                        'seafoam-green': '#A3B18A',
+                        'deep-navy': '#3A405A',
+                        'sand-dune': '#E0CCAE',
+                    },
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom CSS for smooth scrolling and hover effects */
+        html {
+            scroll-behavior: smooth;
+        }
+        .section-padding {
+            padding: 5rem 1rem;
+        }
+        @media (min-width: 768px) {
+            .section-padding {
+                padding: 8rem 4rem;
+            }
+        }
+        /* Mobile menu toggle visibility */
+        .mobile-menu-open {
+            display: flex !important; /* Forces the navigation to show when toggled */
+            height: auto;
+        }
+    </style>
+    <!-- Google Fonts for the aesthetic look -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-coastal-cream font-sans text-deep-navy">
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-coastal-cream/95 backdrop-blur-sm shadow-md">
+        <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+            <!-- Logo/Site Title -->
+            <a href="#home" class="text-2xl font-serif font-bold text-deep-navy tracking-wider hover:text-seafoam-green transition duration-300">
+                Coastal Calm
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav id="desktop-nav" class="hidden md:flex space-x-6 font-sans font-medium">
+                <a href="#home" class="nav-link text-deep-navy hover:text-seafoam-green transition duration-200">Home</a>
+                <a href="#about" class="nav-link text-deep-navy hover:text-seafoam-green transition duration-200">Our Story</a>
+                <a href="#services" class="nav-link text-deep-navy hover:text-seafoam-green transition duration-200">Services</a>
+                <a href="#portfolio" class="nav-link text-deep-navy hover:text-seafoam-green transition duration-200">Portfolio</a>
+                <a href="#pricing" class="nav-link text-deep-navy hover:text-seafoam-green transition duration-200">Pricing</a>
+                <a href="#contact" class="nav-link text-deep-navy hover:text-seafoam-green transition duration-200">Contact</a>
+                <!-- You would duplicate links 4 more times here to reach 10 pages/sections -->
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-toggle" class="md:hidden text-2xl p-2 rounded-full hover:bg-sand-dune/50 transition duration-150" aria-label="Toggle Navigation">
+                &#9776;
+            </button>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <nav id="mobile-nav" class="hidden flex-col items-center space-y-4 py-4 md:hidden bg-coastal-cream border-t border-sand-dune">
+            <a href="#home" class="nav-link block w-full text-center py-2 text-deep-navy hover:bg-sand-dune transition duration-200">Home</a>
+            <a href="#about" class="nav-link block w-full text-center py-2 text-deep-navy hover:bg-sand-dune transition duration-200">Our Story</a>
+            <a href="#services" class="nav-link block w-full text-center py-2 text-deep-navy hover:bg-sand-dune transition duration-200">Services</a>
+            <a href="#portfolio" class="nav-link block w-full text-center py-2 text-deep-navy hover:bg-sand-dune transition duration-200">Portfolio</a>
+            <a href="#pricing" class="nav-link block w-full text-center py-2 text-deep-navy hover:bg-sand-dune transition duration-200">Pricing</a>
+            <a href="#contact" class="nav-link block w-full text-center py-2 text-deep-navy hover:bg-sand-dune transition duration-200">Contact</a>
+            <!-- Duplicate 4 more links here -->
+        </nav>
+    </header>
+
+    <!-- Main Content Wrapper -->
+    <main>
+
+        <!-- 1. Home Section (Hero) -->
+        <section id="home" class="section-padding min-h-screen flex items-center justify-center bg-cover bg-center" style="background-image: url('https://placehold.co/1920x1080/E0CCAE/deep-navy?text=Minimalist+Seascape');">
+            <div class="max-w-4xl text-center bg-white/80 p-8 rounded-xl shadow-2xl backdrop-blur-sm">
+                <p class="text-lg uppercase tracking-widest text-seafoam-green font-medium mb-3">Welcome to Serenity</p>
+                <h1 class="text-6xl md:text-8xl font-serif font-extralight leading-none mb-6 text-deep-navy">
+                    Coastal Calm
+                </h1>
+                <p class="text-xl md:text-2xl font-sans mb-8">
+                    Curated designs where peace and elegance intersect. Discover the art of essential living.
+                </p>
+                <a href="#services" class="inline-block bg-seafoam-green text-white px-8 py-3 rounded-full text-lg font-semibold shadow-lg hover:bg-seafoam-green/80 transform hover:scale-105 transition duration-300">
+                    View Our Services
+                </a>
+            </div>
+        </section>
+
+        <!-- 2. About Section (Our Story) -->
+        <section id="about" class="section-padding bg-sand-dune">
+            <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <span class="text-sm uppercase tracking-widest text-deep-navy">Who We Are</span>
+                    <h2 class="text-5xl font-serif font-semibold text-deep-navy">
+                        The Philosophy of Less
+                    </h2>
+                    <p class="text-lg leading-relaxed">
+                        Founded on the principles of wabi-sabi and Scandinavian minimalism, Coastal Calm believes true beauty lies in imperfection and utility. Our story began with a simple idea: to remove everything unnecessary and amplify the joy of what remains. We focus on natural light, texture, and sustainable, high-quality materials.
+                    </p>
+                    <p class="text-lg leading-relaxed border-l-4 border-seafoam-green pl-4 italic">
+                        "Elegance is not about being noticed, it's about being remembered." - Giorgio Armani
+                    </p>
+                </div>
+                <!-- Placeholder Image (Aesthetic) -->
+                <div class="rounded-xl shadow-2xl overflow-hidden aspect-square">
+                    <img src="https://placehold.co/600x600/F8F4E3/3A405A?text=Wabi-Sabi+Inspiration" alt="Minimalist interior design" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Services Section -->
+        <section id="services" class="section-padding">
+            <div class="max-w-7xl mx-auto text-center">
+                <h2 class="text-5xl font-serif font-semibold mb-4">Our Offerings</h2>
+                <p class="text-xl mb-16 max-w-3xl mx-auto text-deep-navy/80">
+                    We translate your dreams into tangible spaces, specializing in four key areas of design and well-being.
+                </p>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Service Card 1 -->
+                    <div class="p-6 bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border-t-4 border-seafoam-green">
+                        <svg class="w-12 h-12 mx-auto mb-4 text-seafoam-green" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1v1H9V7zm0 3h1v1H9v-1zm0 3h1v1H9v-1zm0 3h1v1H9v-1z"></path></svg>
+                        <h3 class="text-2xl font-serif font-bold mb-2">Interior Styling</h3>
+                        <p class="text-deep-navy/70">Holistic arrangement of furniture, art, and accessories for a curated feel.</p>
+                    </div>
+                    <!-- Service Card 2 -->
+                    <div class="p-6 bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border-t-4 border-sand-dune">
+                        <svg class="w-12 h-12 mx-auto mb-4 text-sand-dune" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0h6m-6 0h-2M9 20h6"></path></svg>
+                        <h3 class="text-2xl font-serif font-bold mb-2">Architectural Redraw</h3>
+                        <p class="text-deep-navy/70">Rethinking layouts to maximize light, flow, and purpose in existing structures.</p>
+                    </div>
+                    <!-- Service Card 3 -->
+                    <div class="p-6 bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border-t-4 border-seafoam-green">
+                        <svg class="w-12 h-12 mx-auto mb-4 text-seafoam-green" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <h3 class="text-2xl font-serif font-bold mb-2">Timeline Management</h3>
+                        <p class="text-deep-navy/70">Expert coordination of vendors, contractors, and deadlines to ensure efficiency.</p>
+                    </div>
+                    <!-- Service Card 4 -->
+                    <div class="p-6 bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border-t-4 border-sand-dune">
+                        <svg class="w-12 h-12 mx-auto mb-4 text-sand-dune" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.567 23.567 0 0112 15c-3.189 0-5.97-.627-8.75-2.245M12 3a9 9 0 008 5.766M12 3a9 9 0 01-8 5.766M12 3v13.5"></path></svg>
+                        <h3 class="text-2xl font-serif font-bold mb-2">Wellness Integration</h3>
+                        <p class="text-deep-navy/70">Design focused on natural light, air quality, and biophilic elements.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Portfolio Section (Gallery) -->
+        <section id="portfolio" class="section-padding bg-deep-navy text-coastal-cream">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="text-5xl font-serif font-semibold">Recent Projects</h2>
+                    <p class="text-xl text-coastal-cream/80 mt-4">A curated view of our commitment to tranquil design.</p>
+                </div>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Project 1 -->
+                    <div class="group relative overflow-hidden rounded-xl shadow-lg transform transition duration-500 hover:scale-[1.02]">
+                        <img src="https://placehold.co/600x400/A3B18A/F8F4E3?text=Minimal+Living+Room" alt="Minimalist living room" class="w-full h-72 object-cover transition duration-500 group-hover:opacity-80">
+                        <div class="absolute inset-0 bg-deep-navy/40 opacity-0 group-hover:opacity-100 flex items-end p-6 transition duration-300">
+                            <h3 class="text-3xl font-serif font-bold">The Echo Home</h3>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="group relative overflow-hidden rounded-xl shadow-lg transform transition duration-500 hover:scale-[1.02]">
+                        <img src="https://placehold.co/600x400/E0CCAE/3A405A?text=Zen+Garden+Patio" alt="Zen Garden Patio" class="w-full h-72 object-cover transition duration-500 group-hover:opacity-80">
+                        <div class="absolute inset-0 bg-deep-navy/40 opacity-0 group-hover:opacity-100 flex items-end p-6 transition duration-300">
+                            <h3 class="text-3xl font-serif font-bold">Patio of Reflection</h3>
+                        </div>
+                    </div>
+                    <!-- Project 3 -->
+                    <div class="group relative overflow-hidden rounded-xl shadow-lg transform transition duration-500 hover:scale-[1.02]">
+                        <img src="https://placehold.co/600x400/3A405A/F8F4E3?text=Coastal+Office" alt="Coastal Office" class="w-full h-72 object-cover transition duration-500 group-hover:opacity-80">
+                        <div class="absolute inset-0 bg-deep-navy/40 opacity-0 group-hover:opacity-100 flex items-end p-6 transition duration-300">
+                            <h3 class="text-3xl font-serif font-bold">The Tide Studio</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Pricing Section (Simulating Page 5) -->
+        <section id="pricing" class="section-padding bg-coastal-cream">
+            <div class="max-w-6xl mx-auto text-center">
+                <h2 class="text-5xl font-serif font-semibold mb-4">Transparent Pricing</h2>
+                <p class="text-xl mb-16 max-w-3xl mx-auto text-deep-navy/80">
+                    Choose the level of guidance that best suits your project and timeline.
+                </p>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Plan 1 -->
+                    <div class="p-8 border-2 border-sand-dune rounded-xl bg-white shadow-xl hover:shadow-2xl transition duration-300">
+                        <h3 class="text-3xl font-serif font-bold mb-4 text-seafoam-green">Consultation</h3>
+                        <p class="text-5xl font-extrabold mb-6">$499</p>
+                        <ul class="text-left space-y-3 mb-8 text-lg">
+                            <li class="flex items-center"><span class="text-seafoam-green mr-2">&check;</span> 90-minute virtual session</li>
+                            <li class="flex items-center"><span class="text-seafoam-green mr-2">&check;</span> Design direction feedback</li>
+                            <li class="flex items-center"><span class="text-seafoam-green mr-2">&check;</span> Digital mood board included</li>
+                        </ul>
+                        <a href="#contact" class="inline-block bg-sand-dune text-deep-navy px-6 py-3 rounded-full font-semibold hover:bg-sand-dune/80 transition duration-200">
+                            Book Now
+                        </a>
+                    </div>
+
+                    <!-- Plan 2 (Featured) -->
+                    <div class="p-8 border-4 border-seafoam-green rounded-xl bg-deep-navy text-coastal-cream shadow-2xl scale-[1.05]">
+                        <h3 class="text-3xl font-serif font-bold mb-4 text-sand-dune">Full Service</h3>
+                        <p class="text-5xl font-extrabold mb-6">$8,000+</p>
+                        <ul class="text-left space-y-3 mb-8 text-lg">
+                            <li class="flex items-center"><span class="text-sand-dune mr-2">&check;</span> End-to-end project management</li>
+                            <li class="flex items-center"><span class="text-sand-dune mr-2">&check;</span> Custom 3D renderings</li>
+                            <li class="flex items-center"><span class="text-sand-dune mr-2">&check;</span> Unlimited revisions</li>
+                            <li class="flex items-center"><span class="text-sand-dune mr-2">&check;</span> Contractor sourcing</li>
+                        </ul>
+                        <a href="#contact" class="inline-block bg-seafoam-green text-white px-6 py-3 rounded-full font-semibold hover:bg-seafoam-green/80 transition duration-200">
+                            Inquire
+                        </a>
+                    </div>
+
+                    <!-- Plan 3 -->
+                    <div class="p-8 border-2 border-sand-dune rounded-xl bg-white shadow-xl hover:shadow-2xl transition duration-300">
+                        <h3 class="text-3xl font-serif font-bold mb-4 text-seafoam-green">Design Pack</h3>
+                        <p class="text-5xl font-extrabold mb-6">$2,500</p>
+                        <ul class="text-left space-y-3 mb-8 text-lg">
+                            <li class="flex items-center"><span class="text-seafoam-green mr-2">&check;</span> Detailed sourcing list</li>
+                            <li class="flex items-center"><span class="text-seafoam-green mr-2">&check;</span> Furniture plan & layout</li>
+                            <li class="flex items-center"><span class="text-seafoam-green mr-2">&check;</span> 1 week post-delivery support</li>
+                        </ul>
+                        <a href="#contact" class="inline-block bg-sand-dune text-deep-navy px-6 py-3 rounded-full font-semibold hover:bg-sand-dune/80 transition duration-200">
+                            Order Plan
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Contact Section (Simulating Page 6) -->
+        <section id="contact" class="section-padding bg-sand-dune">
+            <div class="max-w-3xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-5xl font-serif font-semibold">Let's Connect</h2>
+                    <p class="text-xl mt-4 text-deep-navy/80">
+                        Ready to begin your journey to a more peaceful space?
+                    </p>
+                </div>
+                
+                <form action="#" method="POST" class="bg-white p-8 rounded-xl shadow-2xl space-y-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-deep-navy mb-1">Full Name</label>
+                        <input type="text" id="name" name="name" required
+                               class="w-full px-4 py-2 border border-sand-dune rounded-lg focus:ring-seafoam-green focus:border-seafoam-green transition duration-150">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-deep-navy mb-1">Email Address</label>
+                        <input type="email" id="email" name="email" required
+                               class="w-full px-4 py-2 border border-sand-dune rounded-lg focus:ring-seafoam-green focus:border-seafoam-green transition duration-150">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-deep-navy mb-1">Your Vision/Project Summary</label>
+                        <textarea id="message" name="message" rows="5" required
+                                  class="w-full px-4 py-2 border border-sand-dune rounded-lg focus:ring-seafoam-green focus:border-seafoam-green transition duration-150"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-deep-navy text-coastal-cream px-6 py-3 rounded-full font-semibold shadow-lg hover:bg-deep-navy/90 transform hover:scale-[1.01] transition duration-300">
+                        Send Inquiry
+                    </button>
+                </form>
+
+                <div class="mt-8 text-center text-deep-navy/70">
+                    <p>Or call us directly at (555) 555-CCALM</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-deep-navy text-coastal-cream py-10">
+        <div class="max-w-7xl mx-auto px-4 text-center text-sm md:flex md:justify-between md:items-center">
+            <p>&copy; 2025 Coastal Calm Collective. All rights reserved.</p>
+            <div class="mt-4 md:mt-0 space-x-4">
+                <a href="#" class="hover:text-seafoam-green transition duration-200">Privacy Policy</a>
+                <span class="text-seafoam-green">|</span>
+                <a href="#" class="hover:text-seafoam-green transition duration-200">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu Logic -->
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileNav = document.getElementById('mobile-nav');
+        const navLinks = mobileNav.querySelectorAll('.nav-link');
+
+        // Logic to toggle the mobile menu visibility
+        menuToggle.addEventListener('click', () => {
+            mobileNav.classList.toggle('hidden');
+            mobileNav.classList.toggle('mobile-menu-open');
+        });
+
+        // Logic to close the mobile menu when a link is clicked (improves UX)
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileNav.classList.add('hidden');
+                mobileNav.classList.remove('mobile-menu-open');
+            });
+        });
+    </script>
+</body>
+</html>
